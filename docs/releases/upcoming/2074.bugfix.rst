@@ -1,0 +1,1 @@
+Fix the TraitsUI demo entry point with setuptools 82, which removed pkg_resources.
