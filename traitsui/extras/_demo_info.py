@@ -12,7 +12,9 @@
 the ETS demo application.
 """
 
-import pkg_resources
+import os
+
+import traitsui
 
 
 def info(request):
@@ -32,5 +34,5 @@ def info(request):
     return dict(
         version=1,
         name="TraitsUI Demo",
-        root=pkg_resources.resource_filename("traitsui", "examples/demo"),
+        root=os.path.join(os.path.dirname(traitsui.__file__), "examples", "demo"),
     )
