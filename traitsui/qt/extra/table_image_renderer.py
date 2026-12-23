@@ -25,8 +25,10 @@ class TableImageRenderer(TableDelegate):
     text displayed in the same way the default renderer would.
     """
 
-    #: Should the image be scaled to the size of the cell
-    scale_to_cell = Bool(True)
+    def __init__(self, parent=None, scale_to_cell=True):
+        super().__init__(parent)
+        #: Should the image be scaled to the size of the cell
+        self.scale_to_cell = scale_to_cell
 
     # -------------------------------------------------------------------------
     #  TableImageRenderer interface
