@@ -1,0 +1,1 @@
+Fix ``TableImageRenderer`` to work with ``PySide6`` (resolve the Segmentation Fault error).
